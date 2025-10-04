@@ -1,0 +1,12 @@
+new:
+
+better axios error handling (tranparency, hidden retries)
+error handling updating credentials
+
+refacotor:
+
+smarter way to get credentials (forgeDummyURL is probably useless)
+convert to TypeScript
+
+done
+fix court reservations
